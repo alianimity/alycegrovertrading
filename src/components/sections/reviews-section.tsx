@@ -8,23 +8,23 @@ const testimonials = [
   {
     name: "Michael Chen",
     role: "Construction Manager",
-    location: "Hartford, CT",
+    location: "Louisville, KY",
     rating: 5,
-    text: "Linda Schmidt Trades helped us source specialized tools for our latest project. Their attention to detail and competitive pricing saved us both time and money. Highly recommended for any contractor.",
+    text: "Alyce Grover Trading helped us source specialized tools for our latest project. Their attention to detail and competitive pricing saved us both time and money. Highly recommended for any contractor.",
     project: "Industrial Tool Procurement"
   },
   {
     name: "Sarah Williams", 
     role: "Remote Worker",
-    location: "Stamford, CT",
+    location: "Lexington, KY",
     rating: 5,
-    text: "Setting up my home office was overwhelming until I found Linda Schmidt Trades. They created a perfect bundle of furniture and tech equipment within my budget. Professional service from start to finish.",
+    text: "Setting up my home office was overwhelming until I found Alyce Grover Trading. They created a perfect bundle of furniture and tech equipment within my budget. Professional service from start to finish.",
     project: "Home Office Setup"
   },
   {
     name: "David Rodriguez",
     role: "Manufacturing Director", 
-    location: "New Haven, CT",
+    location: "Bowling Green, KY",
     rating: 5,
     text: "The supply optimization consulting we received transformed our procurement process. We're now saving 20% on our annual supply costs while improving quality. Excellent expertise and guidance.",
     project: "Supply Chain Optimization"
@@ -32,7 +32,7 @@ const testimonials = [
   {
     name: "Jennifer Park",
     role: "Small Business Owner",
-    location: "Bridgeport, CT", 
+    location: "Frankfort, KY", 
     rating: 5,
     text: "The trade facilitation service helped us exchange old office furniture for new equipment. The process was seamless and fair. Great way to upgrade without breaking the budget.",
     project: "Equipment Trade & Upgrade"
@@ -40,7 +40,7 @@ const testimonials = [
   {
     name: "Robert Thompson",
     role: "IT Manager",
-    location: "Waterbury, CT",
+    location: "Richmond, KY",
     rating: 5,
     text: "Bulk procurement for our new office expansion was handled flawlessly. From initial consultation to final delivery, everything was coordinated perfectly. Will definitely use again.",
     project: "Office Expansion Project"
@@ -48,7 +48,7 @@ const testimonials = [
   {
     name: "Lisa Martinez",
     role: "DIY Enthusiast", 
-    location: "New London, CT",
+    location: "Somerset, KY",
     rating: 5,
     text: "Custom tool bundles for my workshop renovation were exactly what I needed. The consultation helped me get the right tools within budget. Excellent customer service throughout.",
     project: "Workshop Renovation"

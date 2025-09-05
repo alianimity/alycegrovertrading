@@ -40,8 +40,8 @@ export function AboutMission() {
               <h3 className="text-2xl font-bold text-white">Our Mission</h3>
             </div>
             <p className="text-lg text-neutral-400 leading-relaxed">
-              Linda Schmidt Trades LLC delivers reliable wholesale and retail trading of industrial 
-              and office supplies, serving businesses and individuals with efficient sourcing, 
+              Alyce Grover Trading LLC delivers reliable wholesale and retail procurement of industrial 
+              equipment, tools, and office supplies, serving businesses and individuals with efficient sourcing, 
               competitive pricing, and seamless fulfillment to support professional and personal projects.
             </p>
             <div className="space-y-3">
@@ -78,9 +78,9 @@ export function AboutMission() {
               <h3 className="text-2xl font-bold text-white">Our Vision</h3>
             </div>
             <p className="text-lg text-neutral-400 leading-relaxed">
-              To become a go-to hybrid trader in the Northeast, blending B2B wholesale expertise 
-              with accessible B2C options to facilitate transactions from everyday essentials to 
-              enterprise-scale supply deals.
+              To become a go-to industrial supply and procurement partner in the Southeast, blending B2B wholesale expertise 
+              with accessible B2C options to facilitate transactions from everyday tools to 
+              enterprise-scale equipment deals.
             </p>
             <div className="space-y-3">
               <h4 className="text-lg font-semibold text-brand-primary">Future Goals:</h4>
@@ -113,7 +113,7 @@ export function AboutMission() {
           <div className="inline-flex items-center space-x-3 p-6 rounded-2xl bg-brand-support border border-brand-primary/20">
             <Heart className="h-6 w-6 text-brand-primary" />
             <p className="text-xl font-medium text-white">
-              &ldquo;Trading Tools for Every Trade – From Home to Enterprise&rdquo;
+              &ldquo;Industrial Supply & Procurement – From Home to Enterprise&rdquo;
             </p>
           </div>
         </motion.div>

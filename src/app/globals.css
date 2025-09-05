@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
-/* Linda Schmidt Trades Design System - Tailwind v4 */
+/* Alyce Grover Trading Design System - Tailwind v4 */
 @theme {
-  --color-brand-primary: #D1793F;
-  --color-brand-support: #423833;
+  --color-brand-primary: #D4245C;
+  --color-brand-support: #32142D;
   --color-background: #0a0a0a;
   --color-foreground: #ffffff;
   
@@ -47,5 +47,5 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #b8672f;
+  background: #b91c4a;
 }

@@ -38,12 +38,12 @@ export function AboutStory() {
             
             <div className="space-y-4 text-lg text-neutral-400 leading-relaxed">
               <p>
-                Linda Schmidt Trades LLC was founded with a simple mission: to bridge the gap between 
-                suppliers and customers with professional, efficient, and cost-effective procurement solutions.
+                Alyce Grover Trading LLC was founded with a simple mission: to bridge the gap between 
+                suppliers and customers with professional, efficient, and cost-effective industrial supply and procurement solutions.
               </p>
               
               <p>
-                What started as a small Connecticut-based operation has grown into a trusted partner 
+                What started as a small Kentucky-based operation has grown into a trusted partner 
                 for businesses and individuals across all 50 states. Our hybrid B2B/B2C model allows 
                 us to serve everyone from individual remote workers to large enterprises.
               </p>
@@ -120,7 +120,7 @@ export function AboutStory() {
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-white">Licensed & Insured</h4>
-                  <p className="text-neutral-400">Connecticut LLC with comprehensive coverage</p>
+                  <p className="text-neutral-400">Kentucky LLC with comprehensive coverage</p>
                 </div>
               </div>
             </div>

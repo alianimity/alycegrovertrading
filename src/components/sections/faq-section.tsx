@@ -33,7 +33,7 @@ const rightFaqs = [
   },
   {
     question: "What areas do you serve?",
-    answer: "We serve all 50 states. While we're based in Connecticut, our network of suppliers and logistics partners allows us to coordinate deliveries nationwide efficiently."
+    answer: "We serve all 50 states. While we're based in Kentucky, our network of suppliers and logistics partners allows us to coordinate deliveries nationwide efficiently."
   },
   {
     question: "How do you ensure quality?",
@@ -142,16 +142,16 @@ export function FAQSection() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 mt-4">
               <a 
-                href="mailto:hello@lindaschmidt-trades.com"
+                href="mailto:hello@alycegrovertrading.com"
                 className="px-6 py-3 bg-brand-primary text-white rounded-lg hover:bg-brand-primary/90 transition-colors duration-200 font-medium"
               >
                 Email Us
               </a>
               <a 
-                href="tel:+14757550400"
+                href="tel:+12708028222"
                 className="px-6 py-3 border border-brand-primary/30 text-white rounded-lg hover:bg-brand-primary/10 transition-colors duration-200 font-medium"
               >
-                Call (475) 755-0400
+                Call (270) 802-8222
               </a>
             </div>
           </div>

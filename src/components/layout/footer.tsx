@@ -12,13 +12,13 @@ export function Footer() {
             <div className="flex items-center space-x-3">
               <Image
                 src="/logos/icon-primary.svg"
-                alt="Linda Schmidt Trades"
+                alt="Alyce Grover Trading"
                 width={32}
                 height={32}
                 className="h-8 w-8"
               />
               <span className="text-xl font-bold text-white">
-                Linda Schmidt Trades
+                Alyce Grover Trading
               </span>
             </div>
             <p className="text-neutral-400 text-sm leading-relaxed">
@@ -123,19 +123,19 @@ export function Footer() {
               <div className="flex items-center space-x-3">
                 <Mail className="h-4 w-4 text-brand-primary" />
                 <span className="text-neutral-400 text-sm">
-                  hello@lindaschmidt-trades.com
+                  hello@alycegrovertrading.com
                 </span>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="h-4 w-4 text-brand-primary" />
                 <span className="text-neutral-400 text-sm">
-                  (475) 755-0400
+                  (270) 802-8222
                 </span>
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="h-4 w-4 text-brand-primary" />
                 <span className="text-neutral-400 text-sm">
-                  Connecticut, USA
+                  Eubank, Kentucky
                 </span>
               </div>
             </div>
@@ -149,10 +149,10 @@ export function Footer() {
         <div className="mt-12 pt-8 border-t border-brand-primary/20">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between">
             <p className="text-neutral-500 text-xs">
-              © 2024 Linda Schmidt Trades LLC. All rights reserved.
+              © 2024 Alyce Grover Trading LLC. All rights reserved.
             </p>
             <p className="text-neutral-500 text-xs mt-2 md:mt-0">
-              Connecticut LLC • Licensed and Insured
+              Kentucky LLC • Licensed and Insured
             </p>
           </div>
         </div>

@@ -6,7 +6,7 @@ import { ServiceArea } from "@/components/sections/service-area"
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Get in touch with Linda Schmidt Trades LLC for professional trading and procurement services. Free consultations and custom quotes available.",
+  description: "Get in touch with Alyce Grover Trading LLC for professional trading and procurement services. Free consultations and custom quotes available.",
 }
 
 export default function ContactPage() {

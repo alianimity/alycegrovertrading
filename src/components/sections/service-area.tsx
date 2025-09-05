@@ -19,7 +19,7 @@ export function ServiceArea() {
             Nationwide Service
           </h2>
           <p className="text-xl text-neutral-400 max-w-3xl mx-auto">
-            Based in Connecticut, serving clients across all 50 states with reliable 
+            Based in Kentucky, serving clients across all 50 states with reliable
             procurement and logistics solutions.
           </p>
         </motion.div>
@@ -46,11 +46,11 @@ export function ServiceArea() {
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-white mb-2">
-                    Headquarters: Connecticut
+                    Headquarters: Kentucky
                   </h4>
                   <p className="text-neutral-400">
-                    Licensed Connecticut LLC with deep regional knowledge and relationships 
-                    throughout the Northeast.
+                    Licensed Kentucky LLC with deep regional knowledge and relationships
+                    throughout the Southeast.
                   </p>
                 </div>
               </div>

@@ -158,10 +158,10 @@ export default function PrivacyPolicyPage() {
                   For privacy-related questions, requests, or concerns, please contact us:
                 </p>
                 <div className="text-neutral-300">
-                  <p>Linda Schmidt Trades LLC</p>
+                  <p>Alyce Grover Trading LLC</p>
                   <p>Privacy Officer</p>
-                  <p>Email: hello@lindaschmidt-trades.com</p>
-                  <p>Phone: (475) 755-0400</p>
+                  <p>Email: hello@alycegrovertrading.com</p>
+                  <p>Phone: (270) 802-8222</p>
                   <p>Response time: Within 5 business days</p>
                 </div>
               </div>

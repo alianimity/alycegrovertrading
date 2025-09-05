@@ -11,7 +11,7 @@ const services = [
   {
     icon: Package,
     title: "Bulk Sourcing & Wholesale Supply",
-    description: "Sourcing and supplying non-regulated goods in bulk quantities with direct dropshipping from verified suppliers.",
+    description: "Sourcing and supplying industrial equipment, tools, and office supplies in bulk quantities with direct dropshipping from verified suppliers.",
     priceRange: [500, 50000],
     href: "/services/bulk-sourcing",
     examples: ["Contractor tools", "Office equipment", "IT peripherals"]
@@ -19,7 +19,7 @@ const services = [
   {
     icon: Settings,
     title: "Customized Procurement & Bundling",
-    description: "Creating tailored packages based on client specifications, mixing suppliers for optimal deals.",
+    description: "Creating tailored equipment and supply packages based on client specifications, mixing suppliers for optimal deals and perfect fit.",
     priceRange: [500, 75000],
     href: "/services/custom-procurement", 
     examples: ["DIY toolkits", "Office setups", "Custom bundles"]
@@ -27,7 +27,7 @@ const services = [
   {
     icon: RefreshCw,
     title: "Trade & Barter Facilitation",
-    description: "Matching clients for asset exchanges, valuing items, and facilitating the barter process.",
+    description: "Matching clients for equipment and asset exchanges, professional valuation, and facilitating secure barter transactions.",
     priceRange: [500, 50000],
     href: "/services/trade-barter",
     examples: ["Equipment trades", "Surplus exchanges", "Asset swaps"]
@@ -63,11 +63,11 @@ export function ServicesOverview() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
-            Comprehensive Trading Services
+            Complete Procurement & Supply Solutions
           </h2>
           <p className="text-xl text-neutral-400 max-w-3xl mx-auto">
-            From individual purchases to enterprise-scale procurement, we deliver scalable solutions 
-            that grow with your needs.
+            From individual tool purchases to enterprise-scale industrial supply, we deliver scalable 
+            procurement solutions that grow with your needs.
           </p>
         </motion.div>
 

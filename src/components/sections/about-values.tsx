@@ -98,7 +98,7 @@ export function AboutValues() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
               <div className="space-y-2">
                 <div className="text-brand-primary font-semibold">Business License</div>
-                <div className="text-sm text-neutral-400">Connecticut Secretary of State registered LLC</div>
+                <div className="text-sm text-neutral-400">Kentucky Secretary of State registered LLC</div>
               </div>
               
               <div className="space-y-2">
@@ -108,7 +108,7 @@ export function AboutValues() {
               
               <div className="space-y-2">
                 <div className="text-brand-primary font-semibold">Tax Compliance</div>
-                <div className="text-sm text-neutral-400">Connecticut sales tax registration and compliance</div>
+                <div className="text-sm text-neutral-400">Kentucky sales tax registration and compliance</div>
               </div>
             </div>
             

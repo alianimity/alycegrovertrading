@@ -36,7 +36,7 @@ export function ServicePricing({ tiers }: ServicePricingProps) {
             Transparent Pricing
           </h2>
           <p className="text-xl text-neutral-400 max-w-3xl mx-auto">
-            Choose the service tier that best fits your needs and budget. All pricing includes comprehensive service features.
+            Kentucky residents: Sales tax (6%) applies to tangible goods as required by state law.
           </p>
         </motion.div>
 
@@ -118,7 +118,7 @@ export function ServicePricing({ tiers }: ServicePricingProps) {
             All prices are base estimates. Final pricing may vary based on specific requirements, complexity, and current market conditions.
           </p>
           <p className="text-sm text-neutral-500">
-            Connecticut residents: Sales tax (6.35%) applies to tangible goods as required by state law.
+            Kentucky residents: Sales tax (6%) applies to tangible goods as required by state law.
           </p>
         </motion.div>
       </div>

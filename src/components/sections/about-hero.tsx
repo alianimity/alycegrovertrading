@@ -21,7 +21,7 @@ export function AboutHero() {
           {/* Main headline */}
           <div className="space-y-4">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-              About Linda Schmidt Trades
+              About Alyce Grover Trading
             </h1>
             <p className="text-xl md:text-2xl text-brand-primary font-medium">
               Your trusted partner in professional trading & procurement
@@ -46,7 +46,7 @@ export function AboutHero() {
                 <Building2 className="h-6 w-6 text-brand-primary" />
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-white">Connecticut LLC</div>
+                <div className="text-2xl font-bold text-white">Kentucky LLC</div>
                 <div className="text-sm text-neutral-400">Licensed & Insured</div>
               </div>
             </div>

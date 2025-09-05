@@ -7,28 +7,28 @@ const contactMethods = [
   {
     icon: Mail,
     title: "General Inquiries",
-    primary: "hello@lindaschmidt-trades.com",
+    primary: "hello@alycegrovertrading.com",
     secondary: "For detailed inquiries and quotes",
-    action: "mailto:hello@lindaschmidt-trades.com"
+    action: "mailto:hello@alycegrovertrading.com"
   },
   {
     icon: Mail,
     title: "Customer Support",
-    primary: "support@lindaschmidt-trades.com",
+    primary: "support@alycegrovertrading.com",
     secondary: "For existing project support and questions",
-    action: "mailto:support@lindaschmidt-trades.com"
+    action: "mailto:support@alycegrovertrading.com"
   },
   {
     icon: Phone,
     title: "Phone",
-    primary: "(475) 755-0400",
+    primary: "(270) 802-8222",
     secondary: "Business hours: Mon-Fri 8AM-6PM ET",
-    action: "tel:+14757550400"
+    action: "tel:+12708028222"
   },
   {
     icon: MapPin,
     title: "Location",
-    primary: "Connecticut, USA",
+    primary: "Eubank, Kentucky",
     secondary: "Serving all 50 states nationwide",
     action: null
   }

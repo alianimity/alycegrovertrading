@@ -23,20 +23,20 @@ export function Hero() {
           {/* Main headline */}
           <div className="space-y-4">
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
-              Trading Tools for{" "}
+              Industrial Supply &{" "}
               <span className="text-transparent bg-gradient-to-r from-brand-primary to-orange-400 bg-clip-text">
-                Every Trade
+                Procurement Experts
               </span>
             </h1>
             <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-              From Home to Enterprise
+              Tools, Equipment & Custom Solutions for Every Business
             </p>
           </div>
 
           {/* Description */}
           <p className="text-lg md:text-xl text-neutral-400 max-w-4xl mx-auto leading-relaxed">
-            Professional trading and procurement services for businesses and individuals. 
-            Bulk sourcing, custom procurement, supply consulting, and logistics across all 50 states.
+            Professional procurement and supply chain services for businesses and individuals. 
+            Industrial supplies, office equipment, custom sourcing, and logistics coordination across all 50 states.
           </p>
 
           {/* Stats */}
@@ -106,7 +106,7 @@ export function Hero() {
             className="pt-8"
           >
             <p className="text-sm text-neutral-500">
-              Connecticut LLC • Licensed and Insured • Available Nationwide
+              Kentucky LLC • Licensed and Insured • Available Nationwide
             </p>
           </motion.div>
         </motion.div>

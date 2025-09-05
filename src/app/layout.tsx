@@ -5,34 +5,34 @@ import { Footer } from "@/components/layout/footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "Linda Schmidt Trades LLC | Professional Trading & Procurement Services",
-    template: "%s | Linda Schmidt Trades LLC"
+    default: "Alyce Grover Trading LLC | Professional Trading & Procurement Services",
+    template: "%s | Alyce Grover Trading LLC"
   },
   description: "Professional trading and procurement services for businesses and individuals. Bulk sourcing, custom procurement, supply consulting, and logistics across all 50 states.",
-  keywords: ["trading", "procurement", "wholesale", "bulk sourcing", "supply chain", "Connecticut", "B2B", "B2C"],
-  authors: [{ name: "Linda Schmidt Trades LLC" }],
-  creator: "Linda Schmidt Trades LLC",
-  publisher: "Linda Schmidt Trades LLC",
-  metadataBase: new URL("https://lindaschmidttrades.com"),
+  keywords: ["trading", "procurement", "wholesale", "bulk sourcing", "supply chain", "Kentucky", "B2B", "B2C"],
+  authors: [{ name: "Alyce Grover Trading LLC" }],
+  creator: "Alyce Grover Trading LLC",
+  publisher: "Alyce Grover Trading LLC",
+  metadataBase: new URL("https://alycegrovertrading.com"),
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://lindaschmidttrades.com",
-    title: "Linda Schmidt Trades LLC | Professional Trading & Procurement Services",
+    url: "https://alycegrovertrading.com",
+    title: "Alyce Grover Trading LLC | Professional Trading & Procurement Services",
     description: "Professional trading and procurement services for businesses and individuals. From home office setups to enterprise-scale supply solutions.",
-    siteName: "Linda Schmidt Trades LLC",
+    siteName: "Alyce Grover Trading LLC",
     images: [
       {
         url: "/logos/icon-primary-256x.svg",
         width: 256,
         height: 256,
-        alt: "Linda Schmidt Trades LLC Logo",
+        alt: "Alyce Grover Trading LLC Logo",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Linda Schmidt Trades LLC | Professional Trading & Procurement Services",
+    title: "Alyce Grover Trading LLC | Professional Trading & Procurement Services",
     description: "Professional trading and procurement services for businesses and individuals. From home office setups to enterprise-scale supply solutions.",
     images: ["/logos/icon-primary-256x.svg"],
   },

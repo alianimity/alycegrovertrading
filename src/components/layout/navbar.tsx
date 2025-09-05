@@ -39,13 +39,13 @@ export function Navbar() {
           <Link href="/" className="flex items-center space-x-3 group">
             <Image
               src="/logos/icon-primary.svg"
-              alt="Linda Schmidt Trades"
+              alt="Alyce Grover Trading"
               width={32}
               height={32}
               className="h-8 w-8 transition-transform group-hover:scale-105"
             />
             <span className="font-bold text-lg text-white">
-              Linda Schmidt Trades
+              Alyce Grover Trading
             </span>
           </Link>
 

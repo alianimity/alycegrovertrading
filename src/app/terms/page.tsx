@@ -31,7 +31,7 @@ export default function TermsOfServicePage() {
               <div>
                 <h2 className="text-2xl font-bold text-white mb-4">1. Acceptance of Terms</h2>
                 <p className="text-neutral-300 leading-relaxed">
-                  By accessing and using the services of Linda Schmidt Trades LLC (&quot;Company,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;), 
+                  By accessing and using the services of Alyce Grover Trading LLC (&quot;Company,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;), 
                   you (&quot;Client,&quot; &quot;Customer,&quot; or &quot;you&quot;) agree to be bound by these Terms of Service and all applicable 
                   laws and regulations. If you do not agree with any part of these terms, you may not use our services.
                 </p>
@@ -40,7 +40,7 @@ export default function TermsOfServicePage() {
               <div>
                 <h2 className="text-2xl font-bold text-white mb-4">2. Services Provided</h2>
                 <p className="text-neutral-300 leading-relaxed mb-4">
-                  Linda Schmidt Trades LLC provides the following services:
+                  Alyce Grover Trading LLC provides the following services:
                 </p>
                 <ul className="text-neutral-300 space-y-2 ml-6">
                   <li>• Bulk sourcing and wholesale supply coordination</li>
@@ -99,8 +99,8 @@ export default function TermsOfServicePage() {
               <div>
                 <h2 className="text-2xl font-bold text-white mb-4">8. Intellectual Property</h2>
                 <p className="text-neutral-300 leading-relaxed">
-                  All proprietary processes, methodologies, and business intelligence developed by Linda Schmidt 
-                  Trades LLC remain our intellectual property. Client-specific recommendations and reports become 
+                  All proprietary processes, methodologies, and business intelligence developed by Alyce Grover 
+                  Trading LLC remain our intellectual property. Client-specific recommendations and reports become 
                   the property of the client upon payment completion.
                 </p>
               </div>
@@ -108,8 +108,8 @@ export default function TermsOfServicePage() {
               <div>
                 <h2 className="text-2xl font-bold text-white mb-4">9. Governing Law</h2>
                 <p className="text-neutral-300 leading-relaxed">
-                  These terms are governed by the laws of the State of Connecticut. Any disputes will be resolved 
-                  through binding arbitration in Connecticut, except for small claims court matters.
+                  These terms are governed by the laws of the State of Kentucky. Any disputes will be resolved 
+                  through binding arbitration in Kentucky, except for small claims court matters.
                 </p>
               </div>
 
@@ -119,9 +119,9 @@ export default function TermsOfServicePage() {
                   For questions about these Terms of Service, please contact us at:
                 </p>
                 <div className="text-neutral-300 mt-4">
-                  <p>Linda Schmidt Trades LLC</p>
-                  <p>Email: hello@lindaschmidt-trades.com</p>
-                  <p>Phone: (475) 755-0400</p>
+                  <p>Alyce Grover Trading LLC</p>
+                  <p>Email: hello@alycegrovertrading.com</p>
+                  <p>Phone: (270) 802-8222</p>
                 </div>
               </div>
 
